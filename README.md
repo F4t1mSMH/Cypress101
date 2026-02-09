@@ -26,14 +26,15 @@ This project contains an end-to-end UI automation suite for the OrangeHRM demo a
 ## Project Structure
 
 cypress/
-e2e/
-login/
-dashboard/
-pim/
-admin/
-fixtures/
-support/
-commands.js
-pages/
+  e2e/
+    login/
+    dashboard/
+    pim/
+    admin/
+  fixtures/
+  support/
+    commands.js
+    pages/
 cypress.config.js
+
 
